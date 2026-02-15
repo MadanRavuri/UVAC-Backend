@@ -1,0 +1,43 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "./dist/api",
+    "rootDir": "./api",
+    "target": "es2020",
+    "lib": ["es2020"],
+    "module": "es2020",
+    "strict": false,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "moduleResolution": "node",
+    "noEmit": true,
+    "incremental": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./api/*"]
+    },
+    "typeRoots": ["./node_modules/@types"]
+  },
+  "include": [
+    "api/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "client",
+    "vite.config.ts",
+    "api/vite.ts",
+    "api/drizzle.config.ts",
+    "api/utils/email.ts",
+    "api/services/[route].ts",
+    "api/bookings/[route].ts",
+    "api/contact/[route].ts",
+    "api/auth/[route].ts",
+    "api/services/[route].ts",
+    "api/routes.ts",
+    "api/routes/bookings.ts",
+    "api/db/storage.ts",
+    "**/*.spec.ts"
+  ]
+}
